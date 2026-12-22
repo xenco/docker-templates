@@ -15,7 +15,7 @@
   <Category>HomeAutomation: Tools: Network:Other Status:Stable</Category>
   <WebUI>http://[IP]:[PORT:8090]/</WebUI>
   <TemplateURL/>
-  <Icon>https://dashboard.snapcraft.io/site_media/appmedia/2021/05/hyperIconSmall-1024.png</Icon>
+  <Icon>https://raw.githubusercontent.com/xenco/docker-templates/main/images/hyperion-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
